@@ -3,7 +3,7 @@ layout: project
 title: Ethics in Safety-Critical Systems
 description: Engineering Ethics Essay
 technologies: [N/A]
-image: /assets/images/boeing-crash.jpg
+image: /assets/images/boeing-crash.png
 ---
 
 <embed 
