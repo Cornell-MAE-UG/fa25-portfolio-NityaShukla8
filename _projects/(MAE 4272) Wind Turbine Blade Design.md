@@ -15,3 +15,13 @@ image: /assets/images/wind-turbine.jpg
 **My Contribution:**
 
 **Figures:**
+
+<figure>
+  <img src="{{ '/assets/images/blade-cad.jpg' | relative_url }}" alt="Wind Turbine Blade CAD" style="width: 100%; max-width: 600px;">
+  <figcaption><em>Figure 1: </em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/overall-schematic.jpg' | relative_url }}" alt="Experimental Setup" style="width: 100%; max-width: 600px;">
+  <figcaption><em>Figure 2: </em></figcaption>
+</figure>
