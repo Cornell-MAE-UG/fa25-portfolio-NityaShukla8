@@ -25,3 +25,18 @@ image: /assets/images/wind-turbine.jpg
   <img src="{{ '/assets/images/overall-schematic.jpg' | relative_url }}" alt="Experimental Setup" style="width: 100%; max-width: 600px;">
   <figcaption><em>Figure 2: </em></figcaption>
 </figure>
+
+<figure>
+  <img src="{{ '/assets/images/torque-rotation-rate.jpg' | relative_url }}" alt="Torque vs. Rotation Rate" style="width: 100%; max-width: 600px;">
+  <figcaption><em>Figure 3: </em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/power-rotation-rate.jpg' | relative_url }}" alt="Power vs. Rotation Rate" style="width: 100%; max-width: 600px;">
+  <figcaption><em>Figure 4: </em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/model-measured.jpg' | relative_url }}" alt="Measured-Model" style="width: 100%; max-width: 600px;">
+  <figcaption><em>Figure 5: </em></figcaption>
+</figure>
