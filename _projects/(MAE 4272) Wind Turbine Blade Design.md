@@ -12,7 +12,7 @@ Our team designed and evaluated a three-bladed rotor for a small-scale wind turb
 
 <figure>
   <img src="{{ '/assets/images/overall-schematic.jpg' | relative_url }}" alt="Experimental Setup" style="width: 100%; max-width: 600px;">
-  <figcaption><em>Figure 2: Overall experimental setup corresponding to design project.</em></figcaption>
+  <figcaption><em>Figure 1: Overall experimental setup corresponding to design project.</em></figcaption>
 </figure>
 
 **Design Process:**
@@ -21,7 +21,7 @@ Our design process focused on balancing aerodynamic efficiency, structural relia
 
 <figure>
   <img src="{{ '/assets/images/blade-cad.jpg' | relative_url }}" alt="Wind Turbine Blade CAD" style="width: 100%; max-width: 600px;">
-  <figcaption><em>Figure 1: CAD model of wind turbine blade geometry; isometric view along span of blade.</em></figcaption>
+  <figcaption><em>Figure 2: CAD model of wind turbine blade geometry; isometric view along span of blade.</em></figcaption>
 </figure>
 
 **Testing Summary:**
